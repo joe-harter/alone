@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    #vis.vega-embed {
+      width: 100%;
+      display: flex;
+    }
+
+    #vis.vega-embed details,
+    #vis.vega-embed details summary {
+      position: relative;
+    }
+  </style>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega@5"></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega-lite@5.20.1"></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega-embed@6"></script>
+</head>
+<body>
+  <div id="vis"></div>
+  <script>
+    (function(vegaEmbed) {
+      var spec = {"config": {"view": {"continuousWidth": 300, "continuousHeight": 300}}, "layer": [{"mark": {"type": "circle"}, "encoding": {"color": {"field": "season", "title": "Season", "type": "nominal"}, "opacity": {"value": 0}, "tooltip": [{"field": "season", "title": "Season", "type": "nominal"}], "x": {"field": "x", "title": "Day", "type": "quantitative"}, "y": {"field": "y", "title": "Number of Contestants Remaining", "type": "quantitative"}}, "name": "view_1", "title": ["Number of Contestants Remaining on Each Day on Alone Seasons 1-11"]}, {"mark": {"type": "line", "interpolate": "step-after", "point": true}, "encoding": {"color": {"field": "season", "title": "Season", "type": "nominal"}, "size": {"condition": [{"test": {"not": {"param": "param_1"}}, "value": 1}], "value": 3}, "tooltip": [{"field": "season", "title": "Season", "type": "nominal"}], "x": {"field": "x", "title": "Day", "type": "quantitative"}, "y": {"field": "y", "title": "Number of Contestants Remaining", "type": "quantitative"}}}], "data": {"values": [{"x": 0, "y": 10.0, "season": 1}, {"x": 1, "y": 9.0, "season": 1}, {"x": 2, "y": 8.0, "season": 1}, {"x": 4, "y": 6.0, "season": 1}, {"x": 6, "y": 5.0, "season": 1}, {"x": 8, "y": 4.0, "season": 1}, {"x": 39, "y": 3.0, "season": 1}, {"x": 43, "y": 2.0, "season": 1}, {"x": 55, "y": 1.0, "season": 1}, {"x": 56, "y": 0.0, "season": 1}, {"x": 0, "y": 10.0, "season": 2}, {"x": 1, "y": 9.0, "season": 2}, {"x": 7, "y": 8.0, "season": 2}, {"x": 8, "y": 7.0, "season": 2}, {"x": 21, "y": 5.0, "season": 2}, {"x": 35, "y": 4.0, "season": 2}, {"x": 57, "y": 3.0, "season": 2}, {"x": 59, "y": 2.0, "season": 2}, {"x": 64, "y": 1.0, "season": 2}, {"x": 66, "y": 0.0, "season": 2}, {"x": 0, "y": 10.0, "season": 3}, {"x": 3, "y": 9.0, "season": 3}, {"x": 8, "y": 8.0, "season": 3}, {"x": 35, "y": 7.0, "season": 3}, {"x": 51, "y": 5.0, "season": 3}, {"x": 72, "y": 4.0, "season": 3}, {"x": 73, "y": 3.0, "season": 3}, {"x": 78, "y": 2.0, "season": 3}, {"x": 86, "y": 1.0, "season": 3}, {"x": 87, "y": 0.0, "season": 3}, {"x": 0, "y": 7.0, "season": 4}, {"x": 1, "y": 6.0, "season": 4}, {"x": 2, "y": 5.0, "season": 4}, {"x": 5, "y": 4.0, "season": 4}, {"x": 14, "y": 3.0, "season": 4}, {"x": 49, "y": 2.0, "season": 4}, {"x": 74, "y": 1.0, "season": 4}, {"x": 75, "y": 0.0, "season": 4}, {"x": 0, "y": 10.0, "season": 5}, {"x": 5, "y": 9.0, "season": 5}, {"x": 7, "y": 8.0, "season": 5}, {"x": 9, "y": 7.0, "season": 5}, {"x": 24, "y": 6.0, "season": 5}, {"x": 28, "y": 5.0, "season": 5}, {"x": 35, "y": 4.0, "season": 5}, {"x": 36, "y": 3.0, "season": 5}, {"x": 41, "y": 2.0, "season": 5}, {"x": 56, "y": 1.0, "season": 5}, {"x": 60, "y": 0.0, "season": 5}, {"x": 0, "y": 10.0, "season": 6}, {"x": 4, "y": 9.0, "season": 6}, {"x": 8, "y": 8.0, "season": 6}, {"x": 19, "y": 7.0, "season": 6}, {"x": 32, "y": 6.0, "season": 6}, {"x": 48, "y": 5.0, "season": 6}, {"x": 52, "y": 4.0, "season": 6}, {"x": 69, "y": 3.0, "season": 6}, {"x": 72, "y": 2.0, "season": 6}, {"x": 73, "y": 1.0, "season": 6}, {"x": 77, "y": 0.0, "season": 6}, {"x": 0, "y": 10.0, "season": 7}, {"x": 10, "y": 9.0, "season": 7}, {"x": 12, "y": 8.0, "season": 7}, {"x": 22, "y": 7.0, "season": 7}, {"x": 40, "y": 6.0, "season": 7}, {"x": 44, "y": 4.0, "season": 7}, {"x": 58, "y": 3.0, "season": 7}, {"x": 80, "y": 2.0, "season": 7}, {"x": 89, "y": 1.0, "season": 7}, {"x": 101, "y": 0.0, "season": 7}, {"x": 0, "y": 10.0, "season": 8}, {"x": 6, "y": 9.0, "season": 8}, {"x": 19, "y": 8.0, "season": 8}, {"x": 21, "y": 7.0, "season": 8}, {"x": 22, "y": 6.0, "season": 8}, {"x": 24, "y": 5.0, "season": 8}, {"x": 37, "y": 4.0, "season": 8}, {"x": 67, "y": 3.0, "season": 8}, {"x": 69, "y": 2.0, "season": 8}, {"x": 73, "y": 1.0, "season": 8}, {"x": 74, "y": 0.0, "season": 8}, {"x": 0, "y": 10.0, "season": 9}, {"x": 15, "y": 9.0, "season": 9}, {"x": 20, "y": 8.0, "season": 9}, {"x": 27, "y": 7.0, "season": 9}, {"x": 42, "y": 6.0, "season": 9}, {"x": 43, "y": 5.0, "season": 9}, {"x": 46, "y": 4.0, "season": 9}, {"x": 52, "y": 3.0, "season": 9}, {"x": 63, "y": 2.0, "season": 9}, {"x": 75, "y": 1.0, "season": 9}, {"x": 78, "y": 0.0, "season": 9}, {"x": 0, "y": 10.0, "season": 10}, {"x": 18, "y": 9.0, "season": 10}, {"x": 19, "y": 8.0, "season": 10}, {"x": 20, "y": 7.0, "season": 10}, {"x": 22, "y": 6.0, "season": 10}, {"x": 23, "y": 5.0, "season": 10}, {"x": 40, "y": 4.0, "season": 10}, {"x": 43, "y": 3.0, "season": 10}, {"x": 55, "y": 2.0, "season": 10}, {"x": 64, "y": 1.0, "season": 10}, {"x": 66, "y": 0.0, "season": 10}, {"x": 0, "y": 10.0, "season": 11}, {"x": 4, "y": 9.0, "season": 11}, {"x": 8, "y": 8.0, "season": 11}, {"x": 10, "y": 7.0, "season": 11}, {"x": 18, "y": 6.0, "season": 11}, {"x": 21, "y": 5.0, "season": 11}, {"x": 23, "y": 4.0, "season": 11}, {"x": 42, "y": 3.0, "season": 11}, {"x": 80, "y": 2.0, "season": 11}, {"x": 83, "y": 1.0, "season": 11}, {"x": 84, "y": 0.0, "season": 11}]}, "height": 600, "params": [{"name": "param_1", "select": {"type": "point", "fields": ["season"], "nearest": true, "on": "pointerover"}, "views": ["view_1"]}], "width": "container", "$schema": "https://vega.github.io/schema/vega-lite/v5.20.1.json"};
+      var embedOpt = {"mode": "vega-lite"};
+
+      function showError(el, error){
+          el.innerHTML = ('<div style="color:red;">'
+                          + '<p>JavaScript Error: ' + error.message + '</p>'
+                          + "<p>This usually means there's a typo in your chart specification. "
+                          + "See the javascript console for the full traceback.</p>"
+                          + '</div>');
+          throw error;
+      }
+      const el = document.getElementById('vis');
+      vegaEmbed("#vis", spec, embedOpt)
+        .catch(error => showError(el, error));
+    })(vegaEmbed);
+
+  </script>
+</body>
+</html>
